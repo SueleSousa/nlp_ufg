@@ -1,0 +1,5 @@
+# Ignora toda a pasta data
+data/
+
+# Ignora arquivos .env
+.env

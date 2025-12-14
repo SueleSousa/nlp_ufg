@@ -1,0 +1,47 @@
+# Requirements para DAMO-ConvAI BIRD LLM
+# Projeto de geração de SQL usando LLMs (GPT e Gemini)
+
+# ============================================================================
+# LLM APIs
+# ============================================================================
+# OpenAI API para GPT models
+openai>=1.0.0
+
+# Google Gemini API (biblioteca oficial - recomendada)
+google-genai>=0.3.0
+# Alternativa: biblioteca antiga (use apenas se google-genai não funcionar)
+# google-generativeai>=0.3.0
+
+# ============================================================================
+# Processamento de Dados
+# ============================================================================
+pandas>=1.3.0
+numpy>=1.19.5
+sqlparse>=0.4.0
+openpyxl>=3.0.0  # Para ler arquivos Excel (.xlsx)
+
+# ============================================================================
+# Utilitários e Configuração
+# ============================================================================
+# Carregamento de variáveis de ambiente (.env)
+python-dotenv>=0.19.0
+
+# Barra de progresso
+tqdm>=4.65.0
+
+# Timeout para execução de SQL
+func-timeout>=4.3.5
+
+# ============================================================================
+# Notas:
+# ============================================================================
+# Bibliotecas padrão do Python (não precisam instalação):
+# - json, os, sys, argparse, sqlite3, re, time, multiprocessing
+# - collections, csv, math, typing
+#
+# Instalação:
+#   pip install -r requirements.txt
+#
+# Ou no Windows:
+#   python -m pip install -r requirements.txt
+
